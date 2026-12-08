@@ -1,0 +1,1 @@
+"""Mülakat simülatörü çekirdek paketleri."""
